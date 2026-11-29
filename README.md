@@ -160,3 +160,5 @@ https://blog-api-joua.onrender.com
 ## 👤 Author
 
 Built as a training project by **Elias**.
+
+TEST_API_TOKEN_AbCdEf1234567890GhIj

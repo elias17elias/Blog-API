@@ -1,0 +1,11 @@
+name: Security
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  security:
+    uses: elias17elias/secure-code-gate/.github/workflows/gate.yml@cf7d76ae9d4367711c3d5059e0a3831cfff2ca3d

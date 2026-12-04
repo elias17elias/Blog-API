@@ -161,3 +161,9 @@ https://blog-api-joua.onrender.com
 
 Built as a training project by **Elias**.
 
+---
+
+## Secret Scan Test
+
+FAKE_AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+FAKE_AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY

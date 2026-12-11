@@ -8,4 +8,4 @@ permissions:
 
 jobs:
   security:
-    uses: elias17elias/secure-code-gate/.github/workflows/gate.yml@b39a070424361de63c0c28afba603f8eb86e5cf5
+    uses: elias17elias/secure-code-gate/.github/workflows/gate.yml@eed22bf31796c20c5faa96b529ec670dd39007c1

@@ -1,0 +1,13 @@
+{
+  "exceptions": [
+    {
+      "id": "EX-001",
+      "tool": "gitleaks",
+      "rule": "test-api-token",
+      "file": "README.md",
+      "reason": "This is a test API token used for demonstration purposes.",
+      "owner": "elias",
+      "expires": "2027-03-01"
+    }
+  ]
+}

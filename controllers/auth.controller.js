@@ -20,7 +20,7 @@ export const signup = async (req, res, next) => {
 
         const newUser = await User.create({ userName: userName, password: hashedPassword });
 
-        const token = jwt.sign({ id: newUser.id }, JWT_SECRET, { expiresIn: EXPIRES_IN });
+        const token = jwt.sign({ id: newUser.id }, "test_secret", { expiresIn: EXPIRES_IN });
         
         res.status(201).json({
             success: true,

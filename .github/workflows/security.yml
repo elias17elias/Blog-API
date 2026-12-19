@@ -5,7 +5,6 @@ on:
     branches:
       - main
   pull_request:
-        
 
 permissions:
   contents: read
@@ -13,4 +12,4 @@ permissions:
 
 jobs:
   security:
-    uses: homs-cyber-2026/codegate-elias17elias/.github/workflows/gate.yml@31969c8734272105a0ac46f0cf3cdb2825407d1c
+    uses: elias17elias/secure-code-gate/.github/workflows/gate.yml@ce1600c718ebea10924b97b948e818be71ed9b4dz

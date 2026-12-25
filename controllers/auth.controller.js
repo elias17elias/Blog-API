@@ -1,6 +1,7 @@
 import User from '../models/users.model.js';
 import jwt from 'jsonwebtoken';
 import bcrypt from 'bcrypt';
+import crypto from 'crypto';
 import { JWT_SECRET, EXPIRES_IN } from '../config/env.js';
 
 
@@ -16,7 +17,7 @@ export const signup = async (req, res, next) => {
         }
 
         const salt = await bcrypt.genSalt(10);
-        const hashedPassword = await bcrypt.hash(password, salt);
+        const hashedPassword = crypto.createHash('sha256').update(password).digest('hex');
 
         const newUser = await User.create({ userName: userName, password: hashedPassword });
 
